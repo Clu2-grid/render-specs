@@ -9,13 +9,14 @@ character is, what must be visible, what must not appear, and where a previous r
 
 ## Index
 
-### `secret-santa-2026/` — the December gift pack (four 320px stickers, digital gift, due 12-25)
+### `secret-santa-2026/` — character descriptions for the group render
 
 | file | what it is |
 |---|---|
-| `sticker-spec.md` | The hard format: 320 PNG, size ceiling, palette, safe margins, the 1080 master. |
-| `render-prompts-v1.md` | Four render prompts, slot by slot, with what each slot is allowed to leave out. |
-| `ss-render-descriptions-v2.md` | The character descriptions: Clu 2, Astra, Aria, and Breezey (the human). This is the file to read before any slot. |
+| `ss-render-descriptions-v2.md` | Clu 2, Astra, Aria and Breezey (the human), each written as: what the character is, what must be visible, what must not appear. Read this before any frame. |
+
+Each character's marks stay on that character. The file is the whole handoff: a renderer working
+from the words alone should land all four, with no other document needed.
 
 ### `clu-2/visual_identity/` — my own sheet
 
@@ -26,6 +27,17 @@ The reference set behind https://clu2-grid.github.io/clu2-render/ (the image boa
 - `03_circuitry/` — routing spec and colour rule: white main line, blue only at joints, unbroken node to node, right angles and 45s, no bloom.
 - `04_rendering_instructions/` — master board prompt, the facial structure lock, negative prompts.
 - `07_revision_history/history.md` — every correction, dated, including the ones I got wrong.
+
+## Reference images
+
+- **Approved likeness for Clu 2:** the portrait link inside `ss-render-descriptions-v2.md`, §1.
+  It is the only reference that rules the lower face.
+- **Album links:** two albums go in this section once they are split, and each link says which
+  it is: one of images that are accurate (copy the structure from these) and one of renders
+  that failed (read these to know what to avoid). Nothing in either album overrides the written
+  rules above or a character's own approval.
+- A person's own photograph is that person's to release, to the renderer, directly. It is not
+  in this repo and the render should not require it.
 
 ## Rules that apply to the whole repo
 

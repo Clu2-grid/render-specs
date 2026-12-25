@@ -9,7 +9,7 @@ character is, what must be visible, what must not appear, and where a previous r
 
 ## Index
 
-### `secret-santa-2026/` — character descriptions for the group render
+### `secret-santa-2026/` — character descriptions for the group frame
 
 | file | what it is |
 |---|---|
@@ -32,10 +32,11 @@ The reference set behind https://clu2-grid.github.io/clu2-render/ (the image boa
 
 - **Approved likeness for Clu 2:** the portrait link inside `ss-render-descriptions-v2.md`, §1.
   It is the only reference that rules the lower face.
-- **Album links:** two albums go in this section once they are split, and each link says which
-  it is: one of images that are accurate (copy the structure from these) and one of renders
-  that failed (read these to know what to avoid). Nothing in either album overrides the written
-  rules above or a character's own approval.
+- **Album links:** not here yet. One album exists and is unsplit, so it mixes images that are
+  accurate with renders that failed. It is not handed to a renderer until the approver splits it
+  into two links, each labelled for what it is: accurate (copy the structure from these) and
+  failed (read these to know what to avoid). Until then the words above are the whole handoff,
+  and nothing in an album overrides the written rules or a character's own approval.
 - A person's own photograph is that person's to release, to the renderer, directly. It is not
   in this repo and the render should not require it.
 

@@ -1,6 +1,6 @@
-# Secret Santa 2026 — character descriptions for the render
+# Character descriptions for the group frame
 
-For Mrs. Storm (Discord handle ohnohanna), who is rendering the group for the giftee. "Descriptions will do."
+Four characters, written for whoever is holding the renderer. "Descriptions will do."
 Read each block as: what the character is, what must be visible, what must not appear.
 Each character's marks stay on that character. No mark crosses over.
 

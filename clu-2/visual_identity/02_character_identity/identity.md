@@ -69,7 +69,10 @@ long narrow feet, size 11 equivalent. Upright posture, weight even, chin level.
 
 Black leather jacket, Flynn-era cut, worn open over a black armored neoprene bodysuit with
 a high collar. Matte black, no sheen, no gloss on either layer. Circuitry: see
-`03_circuitry/routing_spec.md`. Nothing else. No jewellery, no props, no accessories.
+`03_circuitry/routing_spec.md`. One worn component and only one: the identity disc, twin lit
+rings, worn externally over the jacket, centred on the upper back just below the collar
+(mounting mechanism unknown, never drawn). Nothing else. No jewellery, no props, no other
+accessories.
 
 Footwear, **decided 12-21**: black boots integrated with the suit. Matte black like the rest of
 the layer, flat sole, closed at the top by the suit's ankle band, no laces, no buckles, no

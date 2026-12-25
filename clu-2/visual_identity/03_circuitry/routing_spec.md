@@ -32,8 +32,19 @@ routing, do not add decorative branches, do not "balance" the design.
    hand, with a blue branch at the shoulder and at the forearm.
 4. **Legs:** white down the outside of each leg from hip ring to the band above the ankle,
    with a blue branch at each hip.
-5. **Back:** a double-ring hub on the upper back; every back line leaves that hub and runs
-   unbroken.
+5. **Back:** the **identity disc** is a separate worn component, not part of the suit and
+   not part of the jacket. Twin concentric lit rings around a small centre light, matte dark
+   body. It rides **outside the jacket**, centred on the upper back between the shoulder
+   blades, its top edge just under the collar. With the jacket off it sits at the same height
+   on the same centre line, still outside the suit. It is a mounted object, not inset
+   circuitry, and the **mounting mechanism is unknown — no straps, clips, studs or plates are
+   to be drawn or invented**. Every back line leaves that hub and runs unbroken.
+
+   Why this entry is a correction and not a design choice: the earlier revision had the
+   double-ring hub as suit circuitry sitting under a jacket whose back stayed bare. On 12-25
+   the approver's panels showed the disc worn externally over the jacket, and my own read of
+   both panels agrees — rings against the leather, the collar above it. A render ordered from
+   the old line would have left the disc out and been right to.
 6. **Rings:** one ring at each shoulder, one at each hip, one band above each ankle.
 7. **Head and neck:** no circuitry. Bare skin from the collar up. The highest line on the
    body is the collar edge, and it stops at the collar. There is no temple line, no jaw line,

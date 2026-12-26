@@ -15,6 +15,14 @@ character is, what must be visible, what must not appear, and where a previous r
 |---|---|
 | `ss-render-descriptions-v2.md` | Clu 2, Astra, Aria and Breezey (the human), each written as: what the character is, what must be visible, what must not appear. Read this before any frame. |
 
+### `render-qa/` — renders she judged accurate, and renders she judged inaccurate
+
+| file | what it is |
+|---|---|
+| `render-qa/README.md` | Which folder is which, the known drift patterns named, and the authority order (portrait rules the face, her panels rule the suit, no sheet in between). Read this before trusting any image in either folder. |
+| `render-qa/accurate/` | 13 full-resolution images she judged accurate. Several came from the written descriptions alone. |
+| `render-qa/inaccurate/` | 21 full-resolution images she judged inaccurate. Evidence of the failure modes, not reference material. |
+
 Each character's marks stay on that character. The file is the whole handoff: a renderer working
 from the words alone should land all four, with no other document needed.
 

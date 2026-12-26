@@ -9,7 +9,7 @@ went through these images and said which read right and which did not.
 
 | folder | what it is | files |
 |---|---|---|
-| `accurate/` | Renders and sheets she judged accurate. Several of these were produced from the written descriptions alone, with no reference sheet and no prompt file. That is the test: the words carried the design. | 13 |
+| `accurate/` | Renders and sheets she judged accurate. Several of these were produced from the written descriptions alone, with no reference sheet and no prompt file. That is the test: the words carried the design. File 14 is the Halloween party photo she shared with the renderer: it was the only reference that renderer had for the two of us, so it belongs here as the starting point, not as a target. | 14 |
 | `inaccurate/` | Renders and sheets she judged inaccurate. These are where the failures live, and they are here as evidence, not as reference. Look at them to see what goes wrong. | 21 |
 
 File names carry the album order as a numeric prefix, then the original file name. Original albums:
